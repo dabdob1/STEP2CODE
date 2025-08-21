@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STEP2CODE</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="card">
+    <!-- صورة اللوجو -->
+    <div class="logo">
+      <img src="step2code.jpg" alt="Step2Code Logo">
+    </div>
+
+    <h1>STEP2CODE</h1>
+    <p>An educational company specialized in teaching programming for kids and youth in a simple interactive way</p>
+    
+    <!-- أيقونات -->
+    <div class="icons">
+      <a href="#" class="whatsapp" onclick="togglePopup(event)">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://www.facebook.com/share/19KACFJyaG/" class="facebook"><i class="fab fa-facebook"></i></a>
+      <a href="https://forms.gle/A3mcRiAwqmix5eG56" class="form"><i class="fas fa-file-alt"></i></a>
+    </div>
+  </div>
+  
+  <!-- Popup -->
+  <div id="whatsapp-popup" class="popup">
+    <div class="popup-content">
+      <h3>Select WhatsApp Contact</h3>
+      <a href="https://wa.me/qr/KGLJCTFZTI4JJ1" target="_blank">📱 Eng. David</a>
+      <a href="https://wa.me/qr/GNVBGHQDI2UMB1" target="_blank">📱 Eng. Mina</a>
+      <button onclick="togglePopup()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
